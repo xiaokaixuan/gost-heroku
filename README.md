@@ -15,6 +15,7 @@
 > ```bash
 > /gost/cert.pem
 > /gost/key.pem
+> docker buildx build --platform linux/amd64,linux/arm64 -t xiaokaixuan/gost-heroku --push .
 > ```
 
 [下载](https://github.com/xiaokaixuan/gost-heroku/releases/tag/v2.11.1)
